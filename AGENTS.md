@@ -1,5 +1,7 @@
 # Project Philosophy: Web Tools for Network Engineers & Systems Administrators
 
+This file holds every agent instruction for this repository. `CLAUDE.md` holds only `@AGENTS.md` so Claude Code loads it. Edit only this file, so the instructions are never duplicated.
+
 ## Core Principles
 
 ### 1. **Simplicity Over Complexity**
